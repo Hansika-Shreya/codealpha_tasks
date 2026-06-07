@@ -1,0 +1,31 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    margin-top:50px;
+    background-color:bisque;
+}
+
+input{
+    width:400px;
+    height: 30px;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    background-color:rgb(155, 37, 106);
+    color:white;
+    border-style: solid;
+    box-shadow: inset 2px 2px 5px gray;
+    cursor:pointer;
+}
+#answerBox{
+    width: 500px;
+    min-height: 100px;
+    border: 2px solid black;
+    margin: 20px auto;
+    padding: 15px;
+    text-align: left;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+}
